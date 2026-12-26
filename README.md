@@ -1,3 +1,54 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# claude-swap: Switch Between Claude Code Accounts
+
+**A command line tool that switches Claude Code accounts, shows the usage of each one, and in this fork can use accounts in the priority order you set.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=c1DmjNlFTQg"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [realiti4/claude-swap](https://github.com/realiti4/claude-swap)
+
+claude-swap by realiti4 stores several Claude Code logins and changes between them with one command. It shows the 5-hour and 7-day usage of every account, can switch by itself before a limit is reached and can run accounts side by side.
+
+SECourses added optional priority tiers to this fork. With the `priority-consume-first` strategy, accounts with a higher number are used first, and a separate weekly threshold decides when to move on.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=c1DmjNlFTQg"><img src="https://img.youtube.com/vi/c1DmjNlFTQg/maxresdefault.jpg" width="100%" alt="Claude Opus 5.6 Finishes What Opus 5.5 Never Could"></a><br><a href="https://www.youtube.com/watch?v=c1DmjNlFTQg"><b>Claude Opus 5.6 Finishes What Opus 5.5 Never Could</b></a><br><a href="https://furkangozukara.com/videos/claude-opus-5-6-finishes-what-opus-5-5-never-could/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=GrqCox0f9E8"><img src="https://img.youtube.com/vi/GrqCox0f9E8/maxresdefault.jpg" width="100%" alt="Claude Opus 5.5 Performs at Claude Fable 5.1 Level on Most Work, Anthropic Says"></a><br><a href="https://www.youtube.com/watch?v=GrqCox0f9E8"><b>Claude Opus 5.5 Performs at Claude Fable 5.1 Level on Most Work, Anthropic Says</b></a><br><a href="https://furkangozukara.com/videos/should-you-switch-to-claude-opus-5-5-where-it-beats-gpt-6-astra-and/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=spIpvGuXjCQ"><img src="https://img.youtube.com/vi/spIpvGuXjCQ/maxresdefault.jpg" width="100%" alt="What Claude Fable 5.2 Actually Did: an OS, 3 Devices, Robot Control and Black Hole Physics"></a><br><a href="https://www.youtube.com/watch?v=spIpvGuXjCQ"><b>What Claude Fable 5.2 Actually Did: an OS, 3 Devices, Robot Control and Black Hole Physics</b></a><br><a href="https://furkangozukara.com/videos/claude-fable-5-2-is-here-1-000-ai-agents-formalized-fermat-s-last/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 🧩 Related SECourses apps and posts
+
+- **[Claude AI Edits Word & Excel Files, Plus Wan Training Arrives](https://www.patreon.com/posts/140048249)**: Claude AI now edits Word documents and Excel spreadsheets; the video also shows Wan and Qwen Image training in Musubi Tuner and IndexTTS2 voice cloning. ([guide](https://furkangozukara.com/apps/claude-ai-edits-word-excel-files-plus-wan-training-arrives/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # claude-swap
 
 Multi-account switcher for Claude Code. Easily switch between multiple Claude accounts without logging out, or let it switch for you before you hit a rate limit. Track usage for every account in a live dashboard, and run accounts in parallel. Works with both the Claude Code CLI and the VS Code extension.
